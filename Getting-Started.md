@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Prerequisites
 
 - Eventum installed and running - `eventum.admin` permission or OP
