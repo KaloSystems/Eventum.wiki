@@ -1,51 +1,81 @@
+# Getting Started
+
+## Prerequisites
+
+- Eventum installed and running - `eventum.admin` permission or OP
 
 ---
 
-## 🔧 Configuration
+## 1 — Create an event
 
-The global `config.yml` is generated automatically on first start:
+```
 
-```yaml
-# Eventum configuration
+/eventum create summer "Summer Event"
 
-# Default fallback world for events without their own fallback_world setting.
-default-fallback-world: "world"
+```
 
-Eventum automatically creates the following folder structure for your event:
+Eventum generates the folder structure automatically:
 
+```
+
+plugins/Eventum-Core/events/summer/ ├── event.json └── plugins/
+
+```
 
 ---
 
-## 2️⃣ Inspect the event.json
+## 2 — List events
 
-Open `plugins/Eventum-Core/events/summer/event.json`.
-
-A freshly created event looks like this:
-
-```json
-{
-  "id": "summer",
-  "name": "Summer Event",
-  "version": "1.0.0",
-  "description": "",
-  "modules": []
-}
+```
 
 /eventum list
 
-`ᴇᴠᴇɴᴛᴜᴍ › Events (1)`
-  `› summer | Summer Event | LOADED`
+```
+
+---
+
+## 3 — View event details
+
+```
 
 /eventum info summer
 
-`ᴇᴠᴇɴᴛᴜᴍ › Event Information`
-  `› ID:          summer`
-  `› Name:        Summer Event`
-  `› Version:     1.0.0`
-  `› Description: —`
-  `› Status:      LOADED`
-  `› Folder:      plugins/Eventum-Core/events/summer`
+```
+
+---
+
+## 4 — Start the event
+
+```
 
 /eventum start summer
 
-`ᴇᴠᴇɴᴛᴜᴍ › Event Summer Event was started.`
+```
+
+---
+
+## 5 — Stop the event
+
+```
+
+/eventum stop summer
+
+```
+
+---
+
+## 6 — Reload
+
+```
+
+/eventum reload summer
+
+/eventum reload
+
+```
+
+> Running events are stopped automatically before reloading.
+
+---
+
+Next: [[Event Structure]]
